@@ -11,7 +11,7 @@
      can fire its real install prompt; in preview / a lone file copy the
      missing manifest is harmless and the Install button opens step-by-step
      instructions instead. -->
-<meta name="theme-color" content="#a14e8e">
+<meta name="theme-color" content="#2e9e6b">
 <meta name="application-name" content="Stars Center">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -778,6 +778,197 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
  /* gentler float so the big picture never looks soft while moving */
  @keyframes heroFloatC{from{transform:translateY(3px)}to{transform:translateY(-4px)}}
 }
+
+/* ===== Eye-friendly light green + white (TDCC-style, Phupho feedback) =====
+   Calm white / very light mint, soft green accents, dark readable text,
+   lots of white space, fewer options at once. Stars magenta stays only
+   inside the small logo. All features/logins unchanged. */
+:root{--brand:#2e9e6b;--brand-d:#1e7a4f;--brand-x:#175c3c;--lav:#e8f4ec;--lav2:#cfe5d4;
+ --pale:#f3f9f4;--cream:#f7fbf7;--ink:#26332a;--mut:#5f6f63;--line:#dce9de;--green:#2e9e6b;
+ --sh:0 8px 24px rgba(38,80,55,.08)}
+html{background:#f7fbf7;scroll-behavior:auto}
+body{color:var(--ink);background:#f7fbf7}
+.demo-bar{background:#eef6ef;color:#43564a;font-weight:600}
+.demo-bar b{color:var(--brand-d)}
+.topbar{background:#fff;color:var(--mut);border-bottom:1px solid var(--line)}
+.topbar a{color:var(--brand-d)}
+.open-pill{background:#f3f9f4;border:1px solid var(--line);color:var(--ink)}
+header{background:#fff;border-bottom:1px solid var(--line);box-shadow:0 2px 14px rgba(38,80,55,.05)}
+.uae-stripe{height:3px}
+.logo b{color:var(--ink)}.logo span{color:var(--mut)}
+.logo-mark{background:#fff;border:1px solid var(--line);box-shadow:none}
+nav.main a{color:#43564a;border:0}
+nav.main a:hover{background:#f3f9f4;color:var(--brand-d)}
+/* calm buttons: one solid green, the rest quiet white */
+.btn,.btn-ghost,.chip,.tab,.slot,.mini,.lang-btn,.pad button{
+ background:#fff!important;color:var(--ink)!important;border:1.5px solid var(--lav2)!important;
+ box-shadow:none;font-weight:700}
+.btn:hover,.chip:hover,.tab:hover,.slot:hover,.mini:hover,.lang-btn:hover,.pad button:hover{
+ background:#f3f9f4!important;color:var(--brand-d)!important;border-color:#a9cdb2!important;box-shadow:none}
+.btn-brand{background:var(--brand)!important;color:#fff!important;border-color:var(--brand)!important;
+ box-shadow:0 6px 16px rgba(46,158,107,.25)}
+.btn-brand:hover{background:var(--brand-d)!important;color:#fff!important;border-color:var(--brand-d)!important}
+.btn-wa{background:#22b45e!important;color:#fff!important;border-color:#22b45e!important}
+.parent-cta{background:#fff!important;color:var(--brand-d)!important;border:1.5px solid var(--brand)!important;box-shadow:none}
+.parent-cta:hover{background:#e8f4ec!important;color:var(--brand-x)!important;border-color:var(--brand-d)!important}
+.chip.on,.tab.on{background:var(--brand)!important;color:#fff!important;border-color:var(--brand)!important}
+.slot.on{background:var(--brand)!important;color:#fff!important;border-color:var(--brand)!important}
+#ownerBtn{border-color:transparent!important;color:#43564a!important}
+#ownerBtn:hover{background:#f3f9f4!important;color:var(--brand-d)!important}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #7cc79c;outline-offset:2px}
+/* hero: white to light mint, no floating orbs/stars, two actions only */
+.hero{background:linear-gradient(180deg,#fff 0%,#f3f9f4 100%)}
+.hero::after{display:none}
+.hero-sky{display:none!important}
+.hero-grid{padding-top:56px;padding-bottom:52px}
+.eyebrow{background:#fff;border:1px solid var(--line);color:var(--brand-d);box-shadow:none}
+h1{color:var(--ink)}h1 .hl{color:var(--brand-d)}
+.lede{color:#43564a}.hero-note{color:var(--mut)}
+.hero-ctas .btn-wa,.hero-ctas .btn-ghost{display:none!important}
+.hero-ctas .btn{min-height:54px;padding-inline:28px;font-size:1rem}
+.stats{margin-top:34px;border-top:1px solid var(--line);padding-top:18px}
+.stat{background:transparent!important;border:0!important;box-shadow:none;padding:4px 6px}
+.stat b{color:var(--brand-d)}.stat span{color:var(--mut)!important}
+.hero-card::before{background:linear-gradient(180deg,#eaf5ee,#f7fbf7);border:1px solid #cfe5d4;
+ box-shadow:0 18px 44px rgba(38,80,55,.12)}
+.hero-card::after{background:radial-gradient(50% 50% at 50% 50%,rgba(38,80,55,.22),rgba(38,80,55,0) 72%);animation:none!important}
+.hero-layer{animation:none!important}
+.hero-badge{background:#fff!important;border:1px solid var(--line)!important;box-shadow:var(--sh);animation:none!important}
+.hero-badge b{color:var(--ink)}.hero-badge span{color:var(--mut)!important}
+.hero-badge .ic{background:#e8f4ec;color:var(--brand-d)!important;border:0}
+.trust{background:#fff;border-block:1px solid var(--line);color:var(--mut)}
+.trust b{color:var(--ink)}
+.partner-logo{border:1px solid var(--line);box-shadow:none}
+/* sections: white / light mint alternating, TDCC-style green italic kickers */
+section{padding:76px 0}
+#how,#consult,#book,#contact{background:#f3f9f4!important}
+#services,#about,#school,#faq{background:#fff!important}
+.kicker,.consult .kicker{color:#4c8a24!important;font-style:italic;text-transform:none;letter-spacing:0;font-size:1.06rem;font-weight:700}
+h2{color:var(--ink)}
+.sec-head p,#about p,#school p{color:var(--mut)!important}
+.stat,.svc,.step,.ccard,.cc,.card,.kpi,.child,details,form.book,.stu-card{
+ background:#fff!important;color:var(--ink);border:1px solid var(--line)!important;box-shadow:var(--sh)}
+.svc:nth-child(n){background:#fff!important}
+.svc h3,.step h3,.ccard h3,.cc h3,.card h3,.kpi b,.child b,.stu-card b{color:var(--ink)}
+.svc p,.step p,.ccard p,.cc p,.kpi span,.child p,.note,.stu-card p{color:var(--mut)!important}
+.svc .ic,.cc .ic,.book-side .ic{background:#e8f4ec;color:var(--brand-d);border:0;box-shadow:none}
+.svc:hover{transform:none;box-shadow:0 12px 30px rgba(38,80,55,.12)}
+.step .num{background:#e8f4ec!important;color:var(--brand-d);border:0}
+.tag{background:#e8f4ec;color:var(--brand-x)}
+.ccard .free{background:#e8f4ec;color:var(--brand-x)}
+.checks li{color:var(--ink)}.checks svg{color:var(--brand)}
+.split img,.team-strip img{border:1px solid var(--line);box-shadow:var(--sh)}
+.team-strip{background:#fff;border:1px solid var(--line);box-shadow:var(--sh)}
+.team-strip h3{color:var(--ink)}.team-strip p{color:var(--mut)}
+.book-side{background:#e8f4ec!important;border:1px solid var(--line)!important;box-shadow:none;color:var(--ink)}
+.book-side h3{color:var(--ink)}.book-side p{color:#43564a!important}
+label{color:var(--ink)}
+input,select,textarea{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+input:focus,select:focus,textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(46,158,107,.16)}
+.slot-msg{color:var(--mut)!important}
+.form-err,.auth-err{color:#b4233a}
+.success{background:#e8f4ec;border:1px solid #a9cdb2}
+.success h3{color:var(--brand-x)}.success p{color:#33503e}
+summary{color:var(--ink)}summary::after{color:var(--brand-d)}details p{color:var(--mut)}
+.hours td{color:var(--mut)}.hours td:last-child{color:var(--ink)}
+.cc a.big{color:var(--brand-d)}
+footer{background:#f3f9f4;border-top:1px solid var(--line)}
+.foot h4{color:var(--ink)}.foot a,.foot p{color:var(--mut)}.foot a:hover{color:var(--brand-d)}
+.copy{background:#e8f4ec;color:#43564a}
+.wa-float{background:#22b45e;color:#fff;border:0;box-shadow:0 10px 24px rgba(34,180,94,.35)}
+#topBtn{background:#fff;color:var(--brand-d);border:1.5px solid var(--lav2);box-shadow:var(--sh)}
+/* install banner + help: quiet white */
+.install-banner{background:#fff;border:1px solid var(--line);box-shadow:var(--sh);color:var(--ink);animation:none!important}
+.install-banner img{border:1px solid var(--line)}
+.install-txt span{color:var(--mut)}
+.install-btn{background:var(--brand);color:#fff;border:1.5px solid var(--brand)}
+.install-x{background:#f3f9f4;color:#43564a}
+.install-hint{color:var(--mut)}
+.install-help{background:rgba(34,51,42,.5)}
+.install-help-card{background:#fff;border:1px solid var(--line);box-shadow:0 24px 60px rgba(34,51,42,.25);color:var(--ink)}
+.install-help-card h2{color:var(--ink)}.install-help-card .ih-sub{color:var(--mut)}
+.ih-x{background:#f3f9f4;color:#43564a;border:1px solid var(--line)}
+.ih-steps li{background:#f3f9f4;border:1px solid var(--line)}
+.ih-steps .n{background:var(--brand);color:#fff}
+.ih-note{background:#e8f4ec;border:1px solid #cfe5d4;color:#33503e}
+.ih-done{background:var(--brand);color:#fff;border:1.5px solid var(--brand)}
+/* staff / parent panels: light too */
+.overlay{background:rgba(34,51,42,.52)}
+.panel{background:#fbfdfb;border:1px solid var(--line);box-shadow:0 24px 60px rgba(34,51,42,.28)}
+.panel-hd{background:#e8f4ec;border-bottom:1px solid var(--line)}
+.panel-hd h2{color:var(--ink)}.panel-hd p{color:var(--mut)}
+.x{background:#fff;color:#43564a;border:1px solid var(--line)}
+.pin-box h3{color:var(--ink)}
+.pin-box .ic{background:#e8f4ec;color:var(--brand-d);border:0}
+.pin-dots i{border-color:#a9cdb2;background:#fff}.pin-dots i.f{background:var(--brand);border-color:var(--brand)}
+#saveBar{background:#e8f4ec;color:var(--brand-x);border:1px solid #a9cdb2}
+#saveBar.flash{box-shadow:0 0 0 4px rgba(46,158,107,.2)}
+.role-card{background:#fff;color:var(--ink);border:1.5px solid var(--line);box-shadow:var(--sh)}
+.role-card b{color:var(--ink)}.role-card span{color:var(--mut)}
+.role-card .pin-chip{background:#e8f4ec;color:var(--brand-x)}
+.role-card.on{background:#e8f4ec;border-color:var(--brand);color:var(--ink)}
+.role-card.on b{color:var(--ink)}.role-card.on span{color:#43564a}
+.role-card.on .pin-chip{background:var(--brand);color:#fff}
+.bar{background:#e8f4ec}.bar i{background:linear-gradient(90deg,#7cc79c,var(--brand))}
+.bar-row{color:var(--ink)}
+.tbl{color:var(--ink)}.tbl th{color:var(--brand-x);background:#e8f4ec}
+.tbl td{border-bottom:1px solid var(--line)}
+.tot-line{color:var(--ink)}.tot-line.grand{color:var(--brand-d);border-top-color:#a9cdb2}
+.prog div{color:var(--mut)}
+.p-new{background:#fff4d6;color:#7a5a00}.p-conf{background:#e8f4ec;color:var(--brand-x)}
+.p-done{background:#e3efe6;color:#33503e}.p-canc{background:#fde4e8;color:#a11f36}
+.p-unmarked{background:#eef1ee;color:#43564a}
+.stu-card .meta{color:var(--mut)}.stu-card .meta b{color:var(--ink)}
+.presence-row,.fee-row,.check-row,.cons-row{border-bottom:1px solid var(--line)}
+.presence-row .who p,.fee-row .who p,.check-row .who p,.cons-row p{color:var(--mut)}
+.fee-nums span{color:var(--mut)}.fee-nums b{color:var(--ink)}
+.sched-day h4{color:var(--brand-d)}
+.time-chip{background:#e8f4ec;border:1px solid #cfe5d4;color:var(--brand-x)}
+.act-card{background:#fff;border:1px solid var(--line)}
+.act-card p{color:var(--mut)}
+.act-card img{border:1px solid var(--line)}
+.act-drop{border:2px dashed #a9cdb2;background:#f3f9f4;color:var(--ink)}
+.act-drop:hover,.act-drop:focus-visible,.act-drop.drag{background:#e8f4ec}
+.act-drop b{color:var(--brand-d)}.act-drop span{color:var(--mut)}
+.act-count,.gallery-count{background:#e8f4ec!important;color:var(--brand-x)!important}
+.media-thumb{border:1px solid var(--line);background:#e8f4ec}
+.media-rm{background:rgba(34,51,42,.85)}
+.media-lightbox{background:rgba(20,32,24,.94)}
+.media-lightbox img,.media-lightbox video{border:2px solid #fff}
+.media-lb-bar{color:#fff}
+.media-lb-bar button{border-color:#fff;background:rgba(255,255,255,.14);color:#fff}
+.auth-note{color:var(--mut)}
+.auth-ok{background:#e8f4ec;color:var(--brand-x);border:1px solid #a9cdb2}
+.auth-switch{color:var(--mut)}.auth-switch button{color:var(--brand-d)}
+.welcome-card p{color:var(--mut)}
+/* phone: bottom nav is the menu; no extra chip row, calm accordion */
+.quick-nav{display:none!important}
+.stats .stat{background:transparent!important;border:0!important;box-shadow:none!important}
+.mobile-bar{background:#fff;border-top:1px solid var(--line)}
+.mnav{color:#43564a}
+.mnav:active{background:#e8f4ec;color:var(--brand-d)}
+.mnav.wa{color:#1da851}
+.mnav.parent-nav{color:var(--brand-d)}
+@media(max-width:760px){
+ section{padding:44px 0}
+ section.acc{background:transparent!important;padding:6px 0}
+ section.acc .acc-toggle{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:var(--sh)}
+ .acc-toggle .acc-hint{color:var(--mut)}
+ .acc-toggle::after{color:var(--brand-d)}
+ section.acc.open .acc-toggle{background:#e8f4ec;color:var(--ink);border-color:#a9cdb2}
+ section.acc.open .acc-toggle .acc-hint{color:var(--mut)}
+ section.acc.open .acc-toggle::after{color:var(--brand-d)}
+ .view-all{background:#fff;color:var(--brand-d);border:1.5px solid var(--brand)}
+ .hero-grid{padding-top:26px;padding-bottom:30px}
+ .hero-ctas{grid-template-columns:1fr}
+ .hero-ctas .btn{min-height:54px;font-size:1rem}
+ .stats{margin-top:22px;padding-top:14px}
+ .stat b{font-size:1.12rem}
+ .trust .wrap{padding:12px 14px}
+ .topbar a{display:none}
+ .topbar .wrap{justify-content:center}
+}
+
 </style>
 </head>
 <body>
@@ -929,7 +1120,7 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
   <div>
     <div class="kicker" data-i18n="aboutK">About Stars Center</div>
     <h2 data-i18n="aboutH">A safe, nurturing place to grow</h2>
-    <p style="color:#f0ddef" data-i18n="aboutP">Since 2006, Stars for Special Abilities &amp; Early Intervention has supported children with developmental delays and special needs in Abu Dhabi. Our team works closely with families to build long-term progress — communication, motor skills, behaviour and social interaction.</p>
+    <p style="color:#43564a" data-i18n="aboutP">Since 2006, Stars for Special Abilities &amp; Early Intervention has supported children with developmental delays and special needs in Abu Dhabi. Our team works closely with families to build long-term progress — communication, motor skills, behaviour and social interaction.</p>
     <ul class="checks" id="aboutChecks"></ul>
     <a class="btn btn-brand" href="#book" data-i18n="aboutBtn">Meet Us — Book Free</a>
   </div>
@@ -948,7 +1139,7 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
   <div>
     <div class="kicker" data-i18n="schK">School Admission Support</div>
     <h2 data-i18n="schH">Ready for school, with confidence</h2>
-    <p style="color:#f0ddef" data-i18n="schP">School-readiness programs that help children transition smoothly into mainstream or specialized schools — with developmental assessments, individualized learning plans and professional reports schools accept.</p>
+    <p style="color:#43564a" data-i18n="schP">School-readiness programs that help children transition smoothly into mainstream or specialized schools — with developmental assessments, individualized learning plans and professional reports schools accept.</p>
     <ul class="checks" id="schoolChecks"></ul>
     <button class="btn btn-brand" type="button" onclick="pickService('school')" data-i18n="schBtn">Request Admission Support</button>
   </div>
@@ -1333,11 +1524,11 @@ footer{content-visibility:auto;contain-intrinsic-size:auto 420px}
           </div>
         </div>
         <div class="card" style="margin-top:15px"><h3>One simple system — Data &amp; Backup, automatic, no file</h3>
-          <p id="pitchP" style="color:#f0ddef;margin-bottom:10px"><b style="color:#ededD5">Replaces Excel attendance + basic ClassDojo</b> with one simple system teachers understand in 1 minute: child check-in/out times, daily activities, homework and incident reports — full Arabic or full English, never mixed. Staff fingerprint scanner stays as it is. Fees stay with Accounts only; teachers never see money. Free running, database under the center's own Gmail.</p>
-          <p style="color:#f0ddef;margin-bottom:10px"><b style="color:#ededD5">✓ Saved automatically.</b> Every change you make — presence, fees, students, appointments — saves by itself the moment you make it. You never download a backup file and you never press a save button.</p>
-          <p style="color:#f0ddef;margin-bottom:10px"><b style="color:#ededD5">This DEMO</b> uses sample data and saves your changes automatically during this session on this device, so you can test everything safely. Refreshing the demo may reset it to the sample data — that is only because it is a demo.</p>
-          <p style="color:#f0ddef;margin-bottom:10px"><b style="color:#ededD5">The real live version</b> connects to a free database under the center's own Gmail account. Every change saves there automatically and instantly, and stays safe even if the computer is changed. No JSON file, no manual backup needed — ever.</p>
-          <p style="color:#f0ddef" dir="rtl" lang="ar"><b style="color:#ededD5">الحفظ التلقائي:</b> كل تغيير — الحضور، الرسوم، الطلاب، المواعيد — يُحفظ تلقائياً فوراً. في النسخة الحقيقية يُحفظ كل شيء في قاعدة بيانات مجانية تحت حساب Gmail الخاص بالمركز. لا ملف نسخ احتياطي ولا حفظ يدوي.</p>
+          <p id="pitchP" style="color:#43564a;margin-bottom:10px"><b style="color:#1e7a4f">Replaces Excel attendance + basic ClassDojo</b> with one simple system teachers understand in 1 minute: child check-in/out times, daily activities, homework and incident reports — full Arabic or full English, never mixed. Staff fingerprint scanner stays as it is. Fees stay with Accounts only; teachers never see money. Free running, database under the center's own Gmail.</p>
+          <p style="color:#43564a;margin-bottom:10px"><b style="color:#1e7a4f">✓ Saved automatically.</b> Every change you make — presence, fees, students, appointments — saves by itself the moment you make it. You never download a backup file and you never press a save button.</p>
+          <p style="color:#43564a;margin-bottom:10px"><b style="color:#1e7a4f">This DEMO</b> uses sample data and saves your changes automatically during this session on this device, so you can test everything safely. Refreshing the demo may reset it to the sample data — that is only because it is a demo.</p>
+          <p style="color:#43564a;margin-bottom:10px"><b style="color:#1e7a4f">The real live version</b> connects to a free database under the center's own Gmail account. Every change saves there automatically and instantly, and stays safe even if the computer is changed. No JSON file, no manual backup needed — ever.</p>
+          <p style="color:#43564a" dir="rtl" lang="ar"><b style="color:#1e7a4f">الحفظ التلقائي:</b> كل تغيير — الحضور، الرسوم، الطلاب، المواعيد — يُحفظ تلقائياً فوراً. في النسخة الحقيقية يُحفظ كل شيء في قاعدة بيانات مجانية تحت حساب Gmail الخاص بالمركز. لا ملف نسخ احتياطي ولا حفظ يدوي.</p>
         </div>
       </div>
     </div>
@@ -1461,7 +1652,7 @@ function renderStatic(){
  var svcList=SERVICES.filter(function(s){return (svcFilter==="all"||s.cat===svcFilter)&&(!svcQuery||(s.en+" "+s.ar+" "+s.dEn+" "+s.dAr).toLowerCase().indexOf(svcQuery)>-1)});
  $("svcGrid").innerHTML=svcList.length?svcList.map(function(s){
   return '<article class="svc"><span class="ic">'+ICONS[s.icon]+"</span><h3>"+esc(s[lang])+"</h3><p>"+esc(lang==="ar"?s.dAr:s.dEn)+'</p><div class="svc-meta"><span class="tag">'+(lang==="ar"?"العمر ":"Ages ")+s.age+'</span><span class="tag">'+(lang==="ar"?(minsAr[s.mins]||s.mins):s.mins)+'</span><span class="tag">'+(lang==="ar"?"الاستشارة الأولى مجانية":"Free first consult")+'</span></div><button type="button" class="btn btn-ghost btn-sm" onclick="pickService(\''+s.id+'\')">'+(lang==="ar"?"احجز مجاناً":"Book Free")+" →</button></article>"}).join("")
-  :'<p style="color:#f0ddef;font-weight:700">'+L("No services match your search — try another word or tap All Services.","لا توجد خدمات مطابقة لبحثك — جرّب كلمة أخرى أو اضغط الكل.")+"</p>";
+  :'<p style="color:#43564a;font-weight:700">'+L("No services match your search — try another word or tap All Services.","لا توجد خدمات مطابقة لبحثك — جرّب كلمة أخرى أو اضغط الكل.")+"</p>";
  $("svcSearch").setAttribute("aria-label",L("Search services","ابحث في الخدمات"));$("svcSearch").placeholder=L("Search services… e.g. speech, ABA, school","ابحث في الخدمات… مثال: نطق، ABA، مدرسة");
  $("fParent").placeholder=L("e.g. Fatima Al Mansoori","مثال: فاطمة المنصوري");
  $("fChild").placeholder=L("e.g. Ahmed","مثال: أحمد");
@@ -1525,8 +1716,8 @@ function renderSlots(){
   html+='<button type="button" aria-pressed="false" class="slot" '+(taken?"disabled":"")+' onclick="pickSlot(this,\''+label+'\')">'+fmtH(hr)+(taken&&!past?" ✕":"")+"</button>";
  }
  box.innerHTML=html;
- if(!avail){msg.textContent=L("No times left on this day — please pick another day.","لا توجد أوقات متاحة في هذا اليوم — اختر يوماً آخر.");msg.style.color="#ffc2cd"}
- else{msg.textContent=L("Crossed times are already booked","الأوقات المشطوبة محجوزة");msg.style.color="#f0ddef"}
+ if(!avail){msg.textContent=L("No times left on this day — please pick another day.","لا توجد أوقات متاحة في هذا اليوم — اختر يوماً آخر.");msg.style.color="#b4233a"}
+ else{msg.textContent=L("Crossed times are already booked","الأوقات المشطوبة محجوزة");msg.style.color="#5f6f63"}
 }
 function pickSlot(btn,label){selSlot=label;document.querySelectorAll(".slot").forEach(function(s){s.classList.remove("on");s.setAttribute("aria-pressed","false")});btn.classList.add("on");btn.setAttribute("aria-pressed","true")}
 var refSeq=1042;
@@ -1921,7 +2112,7 @@ function renderActivities(){
   var c=CHILDREN.filter(function(x){return x.name===a.child})[0];
   var msg=c?encodeURIComponent("Hello "+c.parent+", "+L("update from Stars Center for ","تحديث من مركز ستارز عن ")+a.child+": "+a.title+". "+a.note):"";
   return '<article class="act-card"><span class="pill '+(a.type==="Homework"?"p-new":"p-conf")+'">'+L(a.type,a.type==="Homework"?"واجب منزلي":"نشاط")+'</span> '+
-   '<b style="color:#ededD5">'+esc(a.child)+' — '+esc(a.title)+'</b>'+
+   '<b style="color:#1e7a4f">'+esc(a.child)+' — '+esc(a.title)+'</b>'+
    '<p style="margin-top:6px">'+esc(a.note)+'</p><p class="note">'+niceDate(a.date)+'</p>'+
    galleryHTML(a)+
    (c?'<div class="row-btns"><a class="mini" style="display:inline-block" target="_blank" rel="noopener" href="https://wa.me/'+waNum(c.phone)+'?text='+msg+'">'+L("WhatsApp Parent","واتساب ولي الأمر")+'</a></div>':'')+
@@ -1936,7 +2127,7 @@ function renderIncidents(){
  $("incList").innerHTML=incidents.length?incidents.map(function(a){
   var c=CHILDREN.filter(function(x){return x.name===a.child})[0];
   var msg=c?encodeURIComponent("Hello "+c.parent+", this is Stars Center. Incident report for "+a.child+" today at "+a.time+": "+a.what+" Action taken: "+a.action+" Please call us if you have any questions."): "";
-  return '<article class="act-card"><b style="color:#ededD5">'+esc(a.child)+' · '+esc(a.time)+' · '+niceDate(a.date)+'</b>'+
+  return '<article class="act-card"><b style="color:#1e7a4f">'+esc(a.child)+' · '+esc(a.time)+' · '+niceDate(a.date)+'</b>'+
    '<p style="margin-top:6px"><b>'+L("What happened:","ماذا حدث:")+'</b> '+esc(a.what)+'</p>'+
    '<p><b>'+L("Action taken:","الإجراء المتخذ:")+'</b> '+esc(a.action)+'</p>'+
    (c?'<div class="row-btns"><a class="mini" style="display:inline-block" target="_blank" rel="noopener" href="https://wa.me/'+waNum(c.phone)+'?text='+msg+'">'+L("WhatsApp — Inform Parent","واتساب — إبلاغ ولي الأمر")+'</a></div>':'')+
@@ -2070,7 +2261,7 @@ function showChild(i){
  d.innerHTML="<h3>"+esc(c.name)+"'s progress report</h3>"+
   '<p class="note" style="margin-bottom:11px">'+esc(progName(c))+" · "+esc(c.therapist)+" · Next session: "+esc(c.next)+"</p>"+
   '<div class="prog" style="max-width:520px">'+c.prog.map(function(p){return "<div><span>"+p[0]+'</span><span class="bar"><i style="width:'+p[1]+'%"></i></span><span>'+p[1]+"%</span></div>"}).join("")+"</div>"+
-  '<p style="margin-top:13px"><b>Current goal:</b> '+esc(c.goal)+'</p><p style="color:#f0ddef"><b>Therapist note:</b> '+esc(c.note)+"</p>"+
+  '<p style="margin-top:13px"><b>Current goal:</b> '+esc(c.goal)+'</p><p style="color:#43564a"><b>Therapist note:</b> '+esc(c.note)+"</p>"+
   '<div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:15px"><button class="btn btn-brand btn-sm" onclick="printProgress('+i+')">🖨 Print Progress Report (A4)</button>'+
   '<button class="btn btn-ghost btn-sm" onclick="downloadProgress('+i+')">⬇ Download Report</button>'+
   '<a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/'+waNum(c.phone)+'?text='+encodeURIComponent("Hello "+c.parent+", progress update from Stars Center for "+c.name+": "+c.prog.map(function(p){return p[0]+" "+p[1]+"%"}).join(", ")+". Goal: "+c.goal+". Next session: "+c.next)+'">WhatsApp Report to Parent</a></div>';
@@ -2384,7 +2575,7 @@ function renderParent(){
   '<div class="grid2"><div class="card"><h3>'+L("Progress","التقدم")+" — "+esc(c.name)+'</h3><div class="prog">'+
    c.prog.map(function(pr){return "<div><span>"+L(pr[0],{"Communication":"التواصل","Motor Skills":"المهارات الحركية","Behaviour":"السلوك","Social":"الاجتماعي"}[pr[0]]||pr[0])+'</span><span class="bar"><i style="width:'+pr[1]+'%"></i></span><span>'+pr[1]+"%</span></div>"}).join("")+"</div>"+
    '<p style="margin-top:13px;color:#fdf4fb"><b>'+L("Current goal:","الهدف الحالي:")+"</b> "+esc(c.goal)+"</p>"+
-   '<p style="color:#f0ddef"><b>'+L("Therapist note:","ملاحظة الأخصائي:")+"</b> "+esc(c.note)+"</p></div>"+
+   '<p style="color:#43564a"><b>'+L("Therapist note:","ملاحظة الأخصائي:")+"</b> "+esc(c.note)+"</p></div>"+
   '<div class="card"><h3>'+L("Sessions, attendance & fees","الجلسات والحضور والرسوم")+"</h3>"+
    '<div class="tot-line"><span>'+L("Next session","الجلسة القادمة")+"</span><b>"+esc(c.next)+"</b></div>"+
    '<div class="tot-line"><span>'+L("Session days","أيام الجلسات")+"</span><b>"+esc(c.days)+" · "+esc(c.time)+"</b></div>"+
@@ -2401,7 +2592,7 @@ function renderParent(){
    '<div class="tot-line"><span>'+L("Checked out","وقت الخروج")+'</span><b>'+(getCheck(c).out||L("Still at center","ما زال في المركز"))+'</b></div>'+
    (acts.length?
      acts.map(function(a){
-      return '<article class="act-card" style="margin-top:12px"><span class="pill '+(a.type==="Homework"?"p-new":"p-conf")+'">'+L(a.type,a.type==="Homework"?"واجب منزلي":"نشاط")+'</span> <b style="color:#ededD5">'+esc(a.title)+'</b><p style="margin-top:6px">'+esc(a.note)+'</p>'+galleryHTML(a)+'</article>'}).join("")
+      return '<article class="act-card" style="margin-top:12px"><span class="pill '+(a.type==="Homework"?"p-new":"p-conf")+'">'+L(a.type,a.type==="Homework"?"واجب منزلي":"نشاط")+'</span> <b style="color:#1e7a4f">'+esc(a.title)+'</b><p style="margin-top:6px">'+esc(a.note)+'</p>'+galleryHTML(a)+'</article>'}).join("")
      :'<p class="note" style="margin-top:10px">'+L("No activity posted yet today.","لا نشاط منشور بعد اليوم.")+'</p>')+
    '<p class="note" style="margin-top:11px">'+L("DEMO sample data. Real version: progress, attendance and fee receipts update automatically and save securely under the center's own account.",
      "بيانات نموذجية تجريبية. النسخة الحقيقية: يتحدث التقدم والحضور وإيصالات الرسوم تلقائياً ويُحفظ بأمان تحت حساب المركز الخاص.")+"</p></div></div>";

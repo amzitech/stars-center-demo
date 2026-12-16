@@ -1051,6 +1051,26 @@ footer{background:#f3f9f4;border-top:1px solid var(--line)}
  .hero-sky::before{opacity:.36}
 }
 
+/* ===== Faster floating stars + even more stars =====
+   Stars/sparkles only (balloons keep their slow bob): each star's own
+   duration is scaled to 66%, so the whole field floats noticeably
+   quicker — near stars ~6s a drift instead of ~9-12s — with a slightly
+   wider gentle travel. Still transform/opacity only, still paused
+   off-screen, still off for reduced motion. Star-dust a touch denser. */
+.hero-sky::before{opacity:.52;background-size:128px 120px,182px 168px,88px 96px}
+@media(prefers-reduced-motion:no-preference){
+ .hero-sky .fx-star,.hero-sky .fx-spark{
+  animation-name:starFloaty;
+  animation-duration:calc(var(--d,11s)*.66)}
+ .hero-sky .fx-star.tw,.hero-sky .fx-spark.tw{animation-name:starTwinkle}
+ @keyframes starFloaty{from{transform:translate3d(0,9px,0) rotate(-4deg)}
+  to{transform:translate3d(8px,-15px,0) rotate(5deg)}}
+ @keyframes starTwinkle{from{transform:translate3d(0,7px,0) rotate(-6deg) scale(.84);opacity:calc(var(--o,.6)*.5)}
+  to{transform:translate3d(-6px,-12px,0) rotate(7deg) scale(1.12);opacity:var(--o,.6)}}
+}
+@media(prefers-reduced-motion:reduce){.hero-sky .fx-star,.hero-sky .fx-spark{animation:none!important}}
+@media(max-width:760px){.hero-sky::before{opacity:.4}}
+
 </style>
 </head>
 <body>
@@ -1135,6 +1155,24 @@ footer{background:#f3f9f4;border-top:1px solid var(--line)}
       <span class="fx fx-spark tw" style="--x:78%;--y:88%;--s:14px;--o:.5;--d:8.5s;--dl:-4.5s"></span>
       <span class="fx fx-star pale" style="--x:38%;--y:92%;--s:14px;--o:.5;--d:12s;--dl:-7s"></span>
       <span class="fx fx-star fx-hide-m" style="--x:64%;--y:44%;--s:11px;--o:.45;--d:14s;--dl:-3s"></span>
+      <span class="fx fx-star pale" style="--x:6%;--y:52%;--s:10px;--o:.5;--d:12s;--dl:-6s"></span>
+      <span class="fx fx-star" style="--x:16%;--y:28%;--s:13px;--o:.48;--d:11s;--dl:-2s"></span>
+      <span class="fx fx-star deep" style="--x:24%;--y:72%;--s:11px;--o:.45;--d:13s;--dl:-8s"></span>
+      <span class="fx fx-spark tw" style="--x:28%;--y:18%;--s:9px;--o:.55;--d:7s;--dl:-3s"></span>
+      <span class="fx fx-star pale" style="--x:34%;--y:44%;--s:15px;--o:.42;--d:14s;--dl:-5s"></span>
+      <span class="fx fx-star" style="--x:40%;--y:64%;--s:10px;--o:.5;--d:12s;--dl:-1s"></span>
+      <span class="fx fx-star pale" style="--x:46%;--y:34%;--s:13px;--o:.45;--d:11.5s;--dl:-7s"></span>
+      <span class="fx fx-spark tw" style="--x:50%;--y:90%;--s:12px;--o:.5;--d:8s;--dl:-2.5s"></span>
+      <span class="fx fx-star deep" style="--x:56%;--y:12%;--s:10px;--o:.48;--d:12.5s;--dl:-4s"></span>
+      <span class="fx fx-star pale" style="--x:62%;--y:70%;--s:14px;--o:.42;--d:13.5s;--dl:-9s"></span>
+      <span class="fx fx-spark tw" style="--x:68%;--y:26%;--s:9px;--o:.55;--d:7.5s;--dl:-1.5s"></span>
+      <span class="fx fx-star" style="--x:72%;--y:52%;--s:12px;--o:.48;--d:11s;--dl:-6.5s"></span>
+      <span class="fx fx-star pale" style="--x:76%;--y:82%;--s:10px;--o:.5;--d:12s;--dl:-3.5s"></span>
+      <span class="fx fx-star" style="--x:80%;--y:16%;--s:13px;--o:.45;--d:13s;--dl:-5.5s"></span>
+      <span class="fx fx-star deep" style="--x:86%;--y:60%;--s:11px;--o:.45;--d:12s;--dl:-2.5s"></span>
+      <span class="fx fx-star pale" style="--x:92%;--y:92%;--s:13px;--o:.45;--d:14s;--dl:-7.5s"></span>
+      <span class="fx fx-spark tw" style="--x:94%;--y:74%;--s:10px;--o:.5;--d:8s;--dl:-4s"></span>
+      <span class="fx fx-star pale" style="--x:18%;--y:96%;--s:12px;--o:.45;--d:12.5s;--dl:-6s"></span>
     </div>
     <div class="sky-layer sky-near">
       <span class="fx fx-balloon big-m" style="--x:1.2%;--y:9%;--s:52px;--o:.62;--d:11s;--dl:-2s"></span>
@@ -1156,6 +1194,20 @@ footer{background:#f3f9f4;border-top:1px solid var(--line)}
       <span class="fx fx-spark tw" style="--x:12%;--y:34%;--s:19px;--o:.6;--d:7s;--dl:-2s"></span>
       <span class="fx fx-star deep" style="--x:82%;--y:4%;--s:22px;--o:.5;--d:11.5s;--dl:-9s"></span>
       <span class="fx fx-star pale" style="--x:96%;--y:80%;--s:20px;--o:.5;--d:10s;--dl:-4s"></span>
+      <span class="fx fx-star deep fx-hide-m" style="--x:8%;--y:18%;--s:28px;--o:.48;--d:10s;--dl:-6s"></span>
+      <span class="fx fx-star pale fx-hide-m" style="--x:24%;--y:52%;--s:16px;--o:.45;--d:11s;--dl:-2s"></span>
+      <span class="fx fx-star pale" style="--x:30%;--y:6%;--s:17px;--o:.5;--d:9.5s;--dl:-7s"></span>
+      <span class="fx fx-star fx-hide-m" style="--x:38%;--y:82%;--s:26px;--o:.45;--d:10.5s;--dl:-4.5s"></span>
+      <span class="fx fx-star pale" style="--x:42%;--y:24%;--s:15px;--o:.45;--d:9s;--dl:-1s"></span>
+      <span class="fx fx-star pale fx-hide-m" style="--x:56%;--y:40%;--s:18px;--o:.42;--d:11.5s;--dl:-8s"></span>
+      <span class="fx fx-star fx-hide-m" style="--x:58%;--y:94%;--s:20px;--o:.45;--d:10s;--dl:-3s"></span>
+      <span class="fx fx-star deep fx-hide-m" style="--x:66%;--y:14%;--s:28px;--o:.45;--d:10s;--dl:-5s"></span>
+      <span class="fx fx-star" style="--x:74%;--y:66%;--s:16px;--o:.45;--d:9.5s;--dl:-2.5s"></span>
+      <span class="fx fx-star pale fx-hide-m" style="--x:84%;--y:84%;--s:24px;--o:.42;--d:11s;--dl:-6.5s"></span>
+      <span class="fx fx-star pale" style="--x:90%;--y:28%;--s:15px;--o:.48;--d:9s;--dl:-4s"></span>
+      <span class="fx fx-star deep fx-hide-m" style="--x:96%;--y:64%;--s:18px;--o:.45;--d:10.5s;--dl:-1.5s"></span>
+      <span class="fx fx-spark tw fx-hide-m" style="--x:48%;--y:56%;--s:14px;--o:.5;--d:7s;--dl:-3.5s"></span>
+      <span class="fx fx-spark tw" style="--x:20%;--y:38%;--s:13px;--o:.5;--d:7.5s;--dl:-.5s"></span>
     </div>
     <!-- One big transparent green tree at the back base: see-through
          light-green canopy + soft trunk, behind text/photo, gentle sway. -->
